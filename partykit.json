@@ -1,0 +1,8 @@
+{
+    "name": "my-app",
+    "main": "party/lobby.ts",
+    "parties": {
+        "game": "party/game.ts"
+    },
+    "compatibilityDate": "2025-02-25"
+}
